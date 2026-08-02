@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Learning Platform</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>📚 Interactive Learning Platform</h1>
+            <p>Ask questions, learn at your level</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Left Panel: Controls -->
+            <div class="panel controls-panel">
+                <h2>Choose Topic</h2>
+                <div class="topic-buttons" id="topicButtons">
+                    <button class="topic-btn active" data-topic="photosynthesis">
+                        🌱 Photosynthesis
+                    </button>
+                    <button class="topic-btn" data-topic="dna">
+                        🧬 DNA
+                    </button>
+                    <button class="topic-btn" data-topic="gravity">
+                        🌍 Gravity
+                    </button>
+                </div>
+
+                <h2>Reading Level</h2>
+                <div class="level-buttons">
+                    <button class="level-btn" data-level="beginner">
+                        Beginner (High School)
+                    </button>
+                    <button class="level-btn active" data-level="intermediate">
+                        Intermediate (Undergrad)
+                    </button>
+                    <button class="level-btn" data-level="advanced">
+                        Advanced (Graduate)
+                    </button>
+                </div>
+
+                <h2>Ask a Question</h2>
+                <div class="question-input">
+                    <textarea id="queryInput" placeholder="e.g., How does photosynthesis work?"></textarea>
+                    <button id="askBtn" class="ask-button">Ask Question</button>
+                </div>
+
+                <div class="suggestions">
+                    <h3>Suggested Questions:</h3>
+                    <ul id="suggestionsList">
+                        <li><a href="#" class="suggestion-link">How does photosynthesis work?</a></li>
+                        <li><a href="#" class="suggestion-link">What is the light reaction?</a></li>
+                        <li><a href="#" class="suggestion-link">Explain the Calvin cycle</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Panel: Results -->
+            <div class="panel results-panel">
+                <div id="loading" class="loading" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Thinking...</p>
+                </div>
+
+                <div id="results" style="display: none;">
+                    <div class="explanation-box">
+                        <h3>📖 Explanation</h3>
+                        <div id="explanation" class="explanation-text"></div>
+                    </div>
+
+                    <div class="sources-box">
+                        <h3>📚 Sources Used</h3>
+                        <div id="sources" class="sources-list"></div>
+                    </div>
+                </div>
+
+                <div id="noResults" class="no-results">
+                    <p>👈 Select a topic and ask a question to get started</p>
+                </div>
+
+                <div id="error" class="error-message" style="display: none;"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

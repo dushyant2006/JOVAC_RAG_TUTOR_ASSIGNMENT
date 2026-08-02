@@ -1,0 +1,62 @@
+{
+  "photosynthesis": [
+    {
+      "id": 1,
+      "title": "What is Photosynthesis?",
+      "content": "Photosynthesis is the process by which plants convert light energy from the sun into chemical energy. This chemical energy is stored in glucose (sugar) molecules. The process happens in the leaves of plants, specifically in structures called chloroplasts. Photosynthesis is essential for life on Earth because it produces oxygen and food for most organisms.",
+      "level": "beginner"
+    },
+    {
+      "id": 2,
+      "title": "Light-Dependent Reactions",
+      "content": "Light-dependent reactions occur in the thylakoid membranes of chloroplasts. Chlorophyll absorbs photons, exciting electrons to higher energy states. Water molecules are split (photolysis) releasing oxygen as a byproduct. The excited electrons move through an electron transport chain, creating an electrochemical gradient that drives ATP and NADPH synthesis. These molecules are essential for the next stage of photosynthesis.",
+      "level": "intermediate"
+    },
+    {
+      "id": 3,
+      "title": "Calvin Cycle (Light-Independent Reactions)",
+      "content": "The Calvin cycle fixes CO2 into 3-phosphoglycerate using the enzyme RuBisCO. ATP and NADPH from light reactions reduce this compound to glyceraldehyde-3-phosphate (G3P). One of every six G3P molecules exits the cycle as glucose, while the others regenerate ribulose bisphosphate (RuBP) to continue the cycle. This cycle is also called the dark reactions because it does not require light directly.",
+      "level": "advanced"
+    }
+  ],
+  "dna": [
+    {
+      "id": 1,
+      "title": "DNA Structure",
+      "content": "DNA (deoxyribonucleic acid) is shaped like a double helix, similar to a twisted ladder. It has two strands that spiral around each other. Each strand is made of repeating units called nucleotides. DNA is found in the nucleus of cells and contains the genetic instructions for making all living things. It stores information in the sequence of four chemical bases: adenine, thymine, guanine, and cytosine.",
+      "level": "beginner"
+    },
+    {
+      "id": 2,
+      "title": "Base Pairing and DNA Structure",
+      "content": "DNA nucleotides contain four bases: adenine (A), thymine (T), guanine (G), and cytosine (C). Bases pair specifically: adenine with thymine via two hydrogen bonds, and guanine with cytosine via three hydrogen bonds. This complementary base pairing is crucial for DNA replication and ensures the double helix structure remains stable. The specificity of base pairing allows genetic information to be accurately copied.",
+      "level": "intermediate"
+    },
+    {
+      "id": 3,
+      "title": "DNA Replication Mechanism",
+      "content": "DNA replication is semiconservative, meaning each new DNA molecule contains one original strand and one newly synthesized strand. DNA helicase unwinds the double helix at the replication fork. Primase synthesizes short RNA primers to initiate DNA synthesis. DNA polymerase III adds nucleotides to the leading strand continuously and to the lagging strand as Okazaki fragments (1000-2000 nucleotides each). DNA ligase seals the fragments together, creating complete and identical daughter strands.",
+      "level": "advanced"
+    }
+  ],
+  "gravity": [
+    {
+      "id": 1,
+      "title": "What is Gravity?",
+      "content": "Gravity is a fundamental force that pulls objects toward each other. All objects with mass have gravity, and the larger the mass, the stronger the gravitational pull. On Earth, gravity pulls objects downward toward the center of the planet. This is why things fall when you drop them and why we stay on the ground instead of floating into space. Gravity is responsible for keeping the Moon orbiting Earth and Earth orbiting the Sun.",
+      "level": "beginner"
+    },
+    {
+      "id": 2,
+      "title": "Newton's Law of Universal Gravitation",
+      "content": "Newton's law of universal gravitation states that the gravitational force between two objects is proportional to the product of their masses and inversely proportional to the square of the distance between them. The equation is: F = G(m1*m2)/r². The gravitational constant G equals 6.674 × 10^-11 N⋅m²/kg². This law successfully explains planetary orbits, the motion of falling objects on Earth, and the behavior of galaxies. It was revolutionary because it showed gravity is a universal force affecting all matter.",
+      "level": "intermediate"
+    },
+    {
+      "id": 3,
+      "title": "General Relativity and Spacetime",
+      "content": "Einstein's theory of general relativity shows that gravity is not a force in the traditional sense, but rather a consequence of the curvature of spacetime caused by mass and energy. Massive objects warp the fabric of spacetime around them, and other objects follow geodesic paths (shortest paths) through this curved geometry. This theory explains phenomena that Newton's law cannot, including gravitational lensing (bending of light around massive objects), time dilation near massive bodies, and the existence of black holes. General relativity has been confirmed by numerous experiments and observations.",
+      "level": "advanced"
+    }
+  ]
+}
